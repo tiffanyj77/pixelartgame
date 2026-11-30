@@ -1,9 +1,9 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795463400
+::res://::1796078633
 inventory.gd::GDScript::7000766428104935613::1789329836::0::1::::Inv<>Resource<><>0<>0<><>::
 npc.gd::GDScript::5222487081394754774::1794086841::0::1::::NPC<>CharacterBody2D<><>0<>0<><>::
 player.tscn::PackedScene::2817727207017646351::1789329836::0::1::::<><><>0<>0<><>::uid://sm6gj2k7dd3p::::res://Player/Scripts/player.gd<>uid://cilx0l03rplga::::res://Player/inventory/inv_ui.tscn<>uid://cjpieo78qofms::::res://Player/Scripts/SpriteFINAL.png
-playground.tscn::PackedScene::2551401945194594266::1794086714::0::1::::<><><>0<>0<><>::uid://bge6s5cny58lf::::res://player.tscn<>uid://bwn1y827frqo7::::res://Player/inventory/main_inventory.tres<>uid://1vog8jrhvp64::::res://Player/Sprites/background_final.png<>uid://cgn2umxtptr4q::::res://npc.gd<>uid://bk6pttdtts3bh::::res://Player/Sprites/NPC_compact_spritesheet.png
+playground.tscn::PackedScene::2551401945194594266::1795648923::0::1::::<><><>0<>0<><>::uid://bge6s5cny58lf::::res://player.tscn<>uid://bwn1y827frqo7::::res://Player/inventory/main_inventory.tres<>uid://1vog8jrhvp64::::res://Player/Sprites/background_final.png<>uid://cgn2umxtptr4q::::res://npc.gd<>uid://bk6pttdtts3bh::::res://Player/Sprites/NPC_compact_spritesheet.png<>uid://b6hyxfvcwagai::::res://Player/Sprites/connecting-background.png<>uid://bjwlwtud7pdwi::::res://Player/Sprites/town.png
 README.md::TextFile::-1::1789329836::0::1::::<><><>0<>0<><>::
 ::res://Player/::1789329836
 ::res://Player/inventory/::1789329836

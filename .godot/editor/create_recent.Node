@@ -1,4 +1,6 @@
+CollisionPolygon2D
 CollisionShape2D
-AnimationPlayer
+StaticBody2D
 Sprite2D
+AnimationPlayer
 CharacterBody2D
