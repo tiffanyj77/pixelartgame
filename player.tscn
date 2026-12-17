@@ -175,13 +175,18 @@ _data = {
 }
 
 [node name="Player" type="CharacterBody2D" unique_id=245512142]
+collision_layer = 16
 collision_mask = 16
 script = ExtResource("1_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=775474105]
+light_mask = 16
+visibility_layer = 16
+z_index = 1
 shape = SubResource("CircleShape2D_onrkg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2146286455]
+z_index = 1
 position = Vector2(0, -19)
 texture = ExtResource("3_i3pqv")
 hframes = 9
@@ -195,3 +200,5 @@ offset_left = -10.0
 offset_top = 22.0
 offset_right = -10.0
 offset_bottom = 22.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1377953440]

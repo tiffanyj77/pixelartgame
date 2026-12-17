@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bqqoc5rsmaf44"]
+
+[ext_resource type="Texture2D" uid="uid://dwg245vnjhghl" path="res://Player/Sprites/underground.png" id="1_55yhn"]
+[ext_resource type="PackedScene" uid="uid://bge6s5cny58lf" path="res://player.tscn" id="2_2p5dc"]
+
+[node name="sewer" type="Node2D" unique_id=606763999]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1122597825]
+texture = ExtResource("1_55yhn")
+
+[node name="Player" parent="." unique_id=245512142 instance=ExtResource("2_2p5dc")]
+position = Vector2(-89, -23)

@@ -1,0 +1,5 @@
+res://npc.gd
+res://sewer.tscn
+res://playground.tscn
+res://player.tscn
+res://area_2d.gd
