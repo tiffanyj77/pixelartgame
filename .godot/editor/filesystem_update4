@@ -1,5 +1,6 @@
-res://npc.gd
-res://sewer.tscn
 res://playground.tscn
+res://inventory_manager.gd
+res://Player/Scripts/player.gd
 res://player.tscn
-res://area_2d.gd
+res://sewer.tscn
+res://npc.gd

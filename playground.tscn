@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bjwlwtud7pdwi" path="res://Player/Sprites/town.png" id="7_v7dth"]
 [ext_resource type="Script" uid="uid://cspwwa1o8ym2g" path="res://area_2d.gd" id="8_pi42a"]
 [ext_resource type="Texture2D" uid="uid://bmhguidlu26re" path="res://Player/Sprites/pothole2.png" id="8_v7dth"]
+[ext_resource type="PackedScene" uid="uid://cilx0l03rplga" path="res://Player/inventory/inv_ui.tscn" id="9_pi42a"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m8u5f"]
 texture = ExtResource("2_wt17y")
@@ -648,6 +649,7 @@ tile_map_data = PackedByteArray("AAD2//L/AQAAAAAAAAD2//P/AQAAAAEAAAD2//T/AQAAAAI
 tile_set = SubResource("TileSet_is3ju")
 
 [node name="Player" parent="." unique_id=245512142 groups=["player"] instance=ExtResource("1_rupst")]
+position = Vector2(-98, -38)
 
 [node name="NPC" type="CharacterBody2D" parent="." unique_id=1897005202 node_paths=PackedStringArray("tilemap")]
 position = Vector2(-127, 74)
@@ -771,3 +773,9 @@ shape = SubResource("RectangleShape2D_j3dqr")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="Area2D" unique_id=1029499679]
 collision_layer = 16
+
+[node name="Inv_UI" parent="." unique_id=1420323247 instance=ExtResource("9_pi42a")]
+offset_left = -109.0
+offset_top = -73.0
+offset_right = -109.0
+offset_bottom = -73.0

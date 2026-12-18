@@ -1,2 +1,2 @@
-﻿55224
-/private/var/folders/4w/xz6cmdq97177rblczwz3s4tr0000gn/T/AppTranslocation/5D050FE3-CF14-4C5B-A3CE-BB12DC46CDF1/d/Godot_mono.app/Contents/MacOS/Godot
+﻿51742
+/private/var/folders/4w/xz6cmdq97177rblczwz3s4tr0000gn/T/AppTranslocation/5D2BE1DA-D9DC-40A7-A752-E901C1C6A21C/d/Godot_mono.app/Contents/MacOS/Godot

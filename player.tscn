@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://bge6s5cny58lf"]
 
 [ext_resource type="Script" uid="uid://sm6gj2k7dd3p" path="res://Player/Scripts/player.gd" id="1_onrkg"]
-[ext_resource type="PackedScene" uid="uid://cilx0l03rplga" path="res://Player/inventory/inv_ui.tscn" id="3_hqtel"]
 [ext_resource type="Texture2D" uid="uid://cjpieo78qofms" path="res://Player/Scripts/SpriteFINAL.png" id="3_i3pqv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
@@ -194,11 +193,5 @@ vframes = 4
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=584730201]
 libraries/ = SubResource("AnimationLibrary_nvl01")
-
-[node name="Inv_UI" parent="." unique_id=1420323247 instance=ExtResource("3_hqtel")]
-offset_left = -10.0
-offset_top = 22.0
-offset_right = -10.0
-offset_bottom = 22.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1377953440]

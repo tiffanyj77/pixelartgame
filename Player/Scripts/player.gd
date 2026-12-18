@@ -8,9 +8,6 @@ var state : String = "idle"
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
-@export var inv: Inv
-
-
 func _ready():
 	pass
 	

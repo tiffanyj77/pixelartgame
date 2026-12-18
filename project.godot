@@ -15,6 +15,10 @@ run/main_scene="uid://bcl6hnfxs1kba"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+InventoryManager="*uid://6huwb5msxu4e"
+
 [display]
 
 window/size/viewport_width=320

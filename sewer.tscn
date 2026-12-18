@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dwg245vnjhghl" path="res://Player/Sprites/underground.png" id="1_55yhn"]
 [ext_resource type="PackedScene" uid="uid://bge6s5cny58lf" path="res://player.tscn" id="2_2p5dc"]
+[ext_resource type="PackedScene" uid="uid://cilx0l03rplga" path="res://Player/inventory/inv_ui.tscn" id="3_bvgpd"]
 
 [node name="sewer" type="Node2D" unique_id=606763999]
 
@@ -10,3 +11,9 @@ texture = ExtResource("1_55yhn")
 
 [node name="Player" parent="." unique_id=245512142 instance=ExtResource("2_2p5dc")]
 position = Vector2(-89, -23)
+
+[node name="Inv_UI" parent="." unique_id=1420323247 instance=ExtResource("3_bvgpd")]
+offset_left = -109.0
+offset_top = -21.0
+offset_right = -109.0
+offset_bottom = -21.0

@@ -1,4 +1,3 @@
-
 class_name NPC extends CharacterBody2D
 
 @export var wander_distance: float = 100.0
@@ -21,8 +20,14 @@ var state: String = "idle"
 var map_bounds: Rect2
 
 var move_timer: float = 0.0
+var is_active: bool = false # Stays false until double-clicked
 
 func _ready():
+	starting_position = global_position
+	print("meow")
+	input_pickable = true
+	input_event.connect(_on_input_event)
+
 	var tile_rect = tilemap.get_used_rect()
 	var tile_size = Vector2(tilemap.tile_set.tile_size)
 
@@ -39,7 +44,21 @@ func _ready():
 
 	updateAnimation()
 
+func _on_input_event(_viewport: Viewport, event: InputEvent, _shape_idx: int) -> void:
+	if is_active:
+		return
+
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and event.double_click:
+		is_active = true
+		move_timer = 0.0 # Immediately picks a direction on the next physics frame
+		print(name, " activated")
+
 func _physics_process(delta):
+	if not is_active:
+		velocity = Vector2.ZERO
+		move_and_slide()
+		return
+
 	move_timer -= delta
 
 	# Choose a new direction every 1-3 seconds
@@ -56,12 +75,11 @@ func _physics_process(delta):
 		updateAnimation()
 
 	move_and_slide()
-	
-	
+
 	global_position = global_position.clamp(
-	map_bounds.position + Vector2.ONE * boundary_margin,
-	map_bounds.end - Vector2.ONE * boundary_margin
-)
+		map_bounds.position + Vector2.ONE * boundary_margin,
+		map_bounds.end - Vector2.ONE * boundary_margin
+	)
 
 
 func choose_direction():
