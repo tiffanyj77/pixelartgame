@@ -1,5 +1,7 @@
 class_name Player extends CharacterBody2D
 
+static var spawn_position: Variant = null
+
 var cardinal_direction : Vector2 = Vector2.DOWN
 var direction : Vector2 = Vector2.ZERO
 var move_speed : float = 100.0
@@ -9,7 +11,40 @@ var state : String = "idle"
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
 func _ready():
-	pass
+	if spawn_position != null:
+		global_position = spawn_position
+		spawn_position = null
+	var tilemap = get_parent().get_node_or_null("TileMapLayer")
+	var cam = get_node_or_null("Camera2D")
+	if tilemap and cam:
+		var tile_rect = tilemap.get_used_rect()
+		var tile_size = Vector2(tilemap.tile_set.tile_size)
+		var top_left = tilemap.to_global(Vector2(tile_rect.position) * tile_size)
+		var bottom_right = tilemap.to_global(Vector2(tile_rect.end) * tile_size)
+		var bounds = Rect2(top_left.min(bottom_right), (bottom_right - top_left).abs())
+
+		for sprite_name in ["connecting_png", "town_png"]:
+			var spr = get_parent().get_node_or_null(sprite_name) as Sprite2D
+			if spr and spr.texture:
+				var r = spr.get_rect()
+				var s_top_left = spr.to_global(r.position)
+				var s_bottom_right = spr.to_global(r.end)
+				bounds = bounds.merge(Rect2(s_top_left.min(s_bottom_right), (s_bottom_right - s_top_left).abs()))
+
+		cam.limit_left = int(bounds.position.x)
+		cam.limit_top = int(bounds.position.y)
+		cam.limit_right = int(bounds.end.x)
+		cam.limit_bottom = int(bounds.end.y)
+	elif cam:
+		var bg = get_parent().get_node_or_null("Sprite2D") as Sprite2D
+		if bg and bg.texture:
+			var r = bg.get_rect()
+			var top_left = bg.to_global(r.position)
+			var bottom_right = bg.to_global(r.end)
+			cam.limit_left = int(min(top_left.x, bottom_right.x))
+			cam.limit_top = int(min(top_left.y, bottom_right.y))
+			cam.limit_right = int(max(top_left.x, bottom_right.x))
+			cam.limit_bottom = int(max(top_left.y, bottom_right.y))
 	
 func _process(delta):
 	#use vectors for coordinates (x,y)

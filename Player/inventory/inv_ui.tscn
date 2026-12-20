@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c424sw5btb0lp" path="res://Player/inventory/inventory item images/inventory-background.png" id="2_fgwq7"]
 
 [node name="Inv_UI" type="Control" unique_id=1420323247]
+z_index = 100
 layout_mode = 3
 anchors_preset = 0
 offset_left = 40.0

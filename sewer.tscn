@@ -3,17 +3,70 @@
 [ext_resource type="Texture2D" uid="uid://dwg245vnjhghl" path="res://Player/Sprites/underground.png" id="1_55yhn"]
 [ext_resource type="PackedScene" uid="uid://bge6s5cny58lf" path="res://player.tscn" id="2_2p5dc"]
 [ext_resource type="PackedScene" uid="uid://cilx0l03rplga" path="res://Player/inventory/inv_ui.tscn" id="3_bvgpd"]
+[ext_resource type="Texture2D" uid="uid://bx8ur31w0tyty" path="res://Player/Sprites/treasure_chest.png" id="4_chest"]
+[ext_resource type="Script" uid="uid://cklxqobgd6pa" path="res://sewer_ladder.gd" id="5_ladder"]
+[ext_resource type="Script" uid="uid://dwnqnsu5sm6qy" path="res://treasure_chest.gd" id="6_chest_script"]
+[ext_resource type="Texture2D" path="res://Player/Sprites/blob-enemy-Sheet.png" id="7_blob"]
+[ext_resource type="Script" path="res://blob_enemy.gd" id="8_blob_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j3dqr"]
+size = Vector2(25, 36)
+
+[sub_resource type="Animation" id="Animation_blob_idle"]
+resource_name = "idle"
+length = 0.9
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_blob"]
+_data = {
+&"idle": SubResource("Animation_blob_idle")
+}
 
 [node name="sewer" type="Node2D" unique_id=606763999]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1122597825]
 texture = ExtResource("1_55yhn")
 
+[node name="TreasureChest" type="Sprite2D" parent="." unique_id=1122597826]
+texture = ExtResource("4_chest")
+script = ExtResource("6_chest_script")
+
 [node name="Player" parent="." unique_id=245512142 instance=ExtResource("2_2p5dc")]
 position = Vector2(-89, -23)
 
 [node name="Inv_UI" parent="." unique_id=1420323247 instance=ExtResource("3_bvgpd")]
-offset_left = -109.0
-offset_top = -21.0
-offset_right = -109.0
-offset_bottom = -21.0
+offset_left = -87.0
+offset_top = 79.0
+offset_right = -87.0
+offset_bottom = 79.0
+
+[node name="LadderTrigger" type="Area2D" parent="." unique_id=114624710]
+z_index = 1
+collision_mask = 16
+script = ExtResource("5_ladder")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LadderTrigger" unique_id=1247563735]
+position = Vector2(-89.5, -73)
+shape = SubResource("RectangleShape2D_j3dqr")
+
+[node name="BlobEnemy" type="Sprite2D" parent="." unique_id=1122597829]
+position = Vector2(28, 0)
+texture = ExtResource("7_blob")
+hframes = 9
+script = ExtResource("8_blob_script")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BlobEnemy" unique_id=1122597830]
+libraries/ = SubResource("AnimationLibrary_blob")
+autoplay = &"idle"
