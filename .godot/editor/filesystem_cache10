@@ -1,19 +1,20 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797627988
+::res://::1797820094
 area_2d.gd::GDScript::6068581321334519516::1797627957::0::1::::<>Area2D<><>0<>0<><>::
+blob_enemy.gd::GDScript::5178591560831336448::1797635845::0::1::::<>Sprite2D<><>0<>0<><>::
 inventory.gd::GDScript::7000766428104935613::1789329836::0::1::::Inv<>Resource<><>0<>0<><>::
 inventory_manager.gd::GDScript::2191558523816349190::1797571656::0::1::::<>Node<><>0<>0<><>::
 npc.gd::GDScript::5222487081394754774::1797627667::0::1::::NPC<>CharacterBody2D<><>0<>0<><>::
 player.tscn::PackedScene::2817727207017646351::1797623079::0::1::::<><><>0<>0<><>::uid://sm6gj2k7dd3p::::res://Player/Scripts/player.gd<>uid://cjpieo78qofms::::res://Player/Scripts/SpriteFINAL.png
 playground.tscn::PackedScene::2551401945194594266::1797626007::0::1::::<><><>0<>0<><>::uid://bge6s5cny58lf::::res://player.tscn<>uid://1vog8jrhvp64::::res://Player/Sprites/background_final.png<>uid://cgn2umxtptr4q::::res://npc.gd<>uid://bk6pttdtts3bh::::res://Player/Sprites/NPC_compact_spritesheet.png<>uid://b6hyxfvcwagai::::res://Player/Sprites/connecting-background.png<>uid://bjwlwtud7pdwi::::res://Player/Sprites/town.png<>uid://cspwwa1o8ym2g::::res://area_2d.gd<>uid://bmhguidlu26re::::res://Player/Sprites/pothole2.png<>uid://cilx0l03rplga::::res://Player/inventory/inv_ui.tscn
 README.md::TextFile::-1::1789329836::0::1::::<><><>0<>0<><>::
-sewer.tscn::PackedScene::3543327438249175755::1797627988::0::1::::<><><>0<>0<><>::uid://dwg245vnjhghl::::res://Player/Sprites/underground.png<>uid://bge6s5cny58lf::::res://player.tscn<>uid://cilx0l03rplga::::res://Player/inventory/inv_ui.tscn<>uid://bx8ur31w0tyty::::res://Player/Sprites/treasure_chest.png<>uid://cklxqobgd6pa::::res://sewer_ladder.gd<>uid://dwnqnsu5sm6qy::::res://treasure_chest.gd
-sewer_ladder.gd::GDScript::161731287051378066::1797626452::0::1::::<>Area2D<><>0<>0<><>::
+sewer.tscn::PackedScene::3543327438249175755::1797635845::0::1::::<><><>0<>0<><>::uid://dwg245vnjhghl::::res://Player/Sprites/underground.png<>uid://bge6s5cny58lf::::res://player.tscn<>uid://cilx0l03rplga::::res://Player/inventory/inv_ui.tscn<>uid://bx8ur31w0tyty::::res://Player/Sprites/treasure_chest.png<>uid://cklxqobgd6pa::::res://sewer_ladder.gd<>uid://dwnqnsu5sm6qy::::res://treasure_chest.gd<>res://Player/Sprites/blob-enemy-Sheet.png<>res://blob_enemy.gd
+sewer_ladder.gd::GDScript::161731287051378066::1797635168::0::1::::<>Area2D<><>0<>0<><>::
 treasure_chest.gd::GDScript::8731249186827835508::1797626553::0::1::::<>Sprite2D<><>0<>0<><>::
 ::res://Player/::1789329836
 ::res://Player/inventory/::1789329836
 inventory_item.gd::GDScript::7524152218862583591::1789329836::0::1::::InvItem<>Resource<><>0<>0<><>::
-inv_ui.gd::GDScript::3672416151666977220::1797627949::0::1::::<>Control<><>0<>0<><>::
+inv_ui.gd::GDScript::3672416151666977220::1797635845::0::1::::<>Control<><>0<>0<><>::
 inv_ui.tscn::PackedScene::5358502025138843840::1797596908::0::1::::<><><>0<>0<><>::uid://bsk7fmbiqtw5y::::res://Player/inventory/inv_ui.gd<>uid://c424sw5btb0lp::::res://Player/inventory/inventory item images/inventory-background.png
 inv_ui_slot.tscn::PackedScene::6160623895386045689::1789329836::0::1::::<><><>0<>0<><>::uid://bedelw3mq5hdl::::res://Player/inventory/inventory item images/inventory-slot.png
 main_inventory.tres::Resource/Inv::3959035431839812564::1789329836::0::1::::<><><>0<>0<><>::uid://dfg0xnbod8xxf::::res://Player/inventory/inventory_item.gd<>uid://c60hun5cqviyf::::res://inventory.gd
@@ -25,7 +26,7 @@ inventory-slot.png::CompressedTexture2D::2673632902547450237::1789329836::178959
 sword.png::CompressedTexture2D::1195335936727894308::1797627494::1797627494::1::::<><><>0<>0<>8413c2ef35b4ea5507881381ba38c9b5<>res://.godot/imported/sword.png-b98c888307ed881781a3bb5c84a4298c.ctex::
 treasure_chest_key.png::CompressedTexture2D::5828736138874258335::1795463441::1797596565::1::::<><><>0<>0<>d965dfa04753a150ca200e2fc9680650<>res://.godot/imported/treasure_chest_key.png-004a4bc8f9210ddcf8f3daf727c5b050.ctex::
 ::res://Player/Scripts/::1797571656
-player.gd::GDScript::1290065174989599851::1797626660::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
+player.gd::GDScript::1290065174989599851::1797635168::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
 SpriteFINAL.png::CompressedTexture2D::5436000291839091662::1789329836::1789592272::1::::<><><>0<>0<>61f226e81834deef261c36966d5b656c<>res://.godot/imported/SpriteFINAL.png-c7db5398a1479d7c9477d615207e2ea7.ctex::
 ::res://Player/Sprites/::1797634546
 background_final.png::CompressedTexture2D::1869124368042652015::1789329836::1789592272::1::::<><><>0<>0<>42bda3aad910c5fb08f908b88a93c3a3<>res://.godot/imported/background_final.png-ad17314c726be9288768f051b37717af.ctex::

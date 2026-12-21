@@ -1,8 +1,0 @@
-res://npc.gd
-res://player.tscn
-res://playground.tscn
-res://Player/Scripts/player.gd
-res://sewer.tscn
-res://Player/inventory/inv_ui.gd
-res://area_2d.gd
-res://sewer_ladder.gd
